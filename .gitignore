@@ -25,3 +25,5 @@ temp/
 .idea/dictionaries
 .idea/libraries
 .idea/caches
+config.bat
+node_modules
